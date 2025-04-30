@@ -9,4 +9,5 @@ https://medium.com/@serhatpolat
   <li><a href="https://medium.com/@serhatpolat/using-query-parameters-for-api-requests-in-next-js-4a147573f809">Using query parameters for API requests in Next.js</a></li>
   <li><a href="https://medium.com/@serhatpolat/handling-video-stream-connections-with-emits-in-vue-3-composition-api-8ca0c873bba8">Handling video stream connections with emits in Vue 3 (Composition API)</a></li>
   <li><a href="https://medium.com/@serhatpolat/before-crafting-long-lasting-web-applications-74d5a0f2d8c1">Before Crafting Long Lasting Web Applications</a></li>
+  <li><a href="https://medium.com/@serhatpolat/tech-strategy-for-unusual-ai-application-solutions-fe52c438c899">Tech Strategy for Unusual AI Application Solutions</a></li>
 </ol>
