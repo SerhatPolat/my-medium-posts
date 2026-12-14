@@ -11,4 +11,5 @@ https://medium.com/@serhatpolat
   <li><a href="https://medium.com/@serhatpolat/before-crafting-long-lasting-web-applications-74d5a0f2d8c1">Before Crafting Long Lasting Web Applications</a></li>
   <li><a href="https://medium.com/@serhatpolat/tech-strategy-for-unusual-ai-application-solutions-fe52c438c899">Tech Strategy for Unusual AI Application Solutions</a></li>
   <li><a href="https://medium.com/@serhatpolat/web-based-object-recognition-with-real-time-data-communication-8cbb3524e3a0">Web-based Object Recognition with Real-time Data Communication</a></li>
+  <li><a href="https://medium.com/@serhatpolat/atp-kernel-safer-transactions-for-agentic-ai-systems-ae351ee5c318">ATP Kernel: Safer Transactions for Agentic AI Systems</a></li>
 </ol>
